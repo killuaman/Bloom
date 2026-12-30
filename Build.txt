@@ -1,0 +1,2 @@
+Windows x64 with .NET Framework 4.8 and PowerShell 7.
+Run ./build.ps1 -Check for isolated tests, ./build.ps1 for Bloom.exe, then ./package.ps1 for the per-user MSI.

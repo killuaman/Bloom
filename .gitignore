@@ -1,0 +1,12 @@
+*.exe
+*.msi
+*.pdb
+*.log
+package/
+work/
+.vs/
+bin/
+obj/
+.env*
+*.pfx
+*.user
